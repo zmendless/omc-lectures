@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+media/
+slides/
+mockups/
+build/*.mp4
+build/*.png
